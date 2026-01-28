@@ -1,0 +1,26 @@
+# Игнорировать временные файлы операционной системы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Игнорировать папки редакторов
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Игнорировать временные файлы
+*.tmp
+*.temp
+*.log
+
+# Игнорировать node_modules (если будут использоваться)
+node_modules/
+
+# Игнорировать файлы сборки (если будут)
+dist/
+build/
+
+# Игнорировать личные заметки
+notes.txt
+TODO.txt
